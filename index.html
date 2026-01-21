@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- MINI AI CHAT BOX -->
+<div class="chatBox">
+    <div class="chat-header">🤖 MINI AI ASSISTANT</div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="bot">Hello! Ask me about this website.</div>
+    </div>
+
+    <div class="input-box">
+        <input type="text" id="userInput" placeholder="Ask something...">
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div class="container">
+    <button id="themeToggle">🌙 DARK MODE </button>
+    <button type="button" onclick="loadFromAPI()">Load Students From API</button>
+
+
+
+    <h2>Student Registration Form</h2>
+
+    <form id="studentForm">
+        <input type="text" id="name" placeholder="Enter Name">
+        <div id="Error" class="error"></div>
+
+        <input type="number" id="age" placeholder="Enter Age">
+        <div id="ageError" class="error"></div>
+
+        <button type="submit" id="submitBtn">Add Student</button>
+    </form>
+
+    <h3>Student List</h3>
+    <input type="text" id="searchInput" placeholder="Search student by name">
+
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+</div>
+
+<!-- JS AT BOTTOM -->
+<script src="script.js"></script>
+
+</body>
+</html>
